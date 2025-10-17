@@ -1,0 +1,17 @@
+employee_id,first_name,last_name,email,phone,department,salary,hire_date,status
+1001,John,Doe,john.doe@company.com,555-1234,Sales,75000,2020-01-15,Active
+1002,Jane,Smith,jane.smith@company.com,(555) 234-5678,Marketing,82000,2019-03-22,Active
+1003,Bob,Johnson,bob.johnson@,5551234567,IT,95000,2018-07-10,active
+1004,Alice,,alice.wong@company.com,555-4567,HR,68000,,Active
+1005,Mike,Davis,MIKE.DAVIS@COMPANY.COM,555.789.0123,Sales,75000,2021-05-30,Active
+,Sarah,Lee,sarah.lee@company.com,555-8901,Marketing,,2020-11-12,Active
+1007,Tom,Brown,tom.brown@company.com,555-2345,IT,98000,2017-09-05,Inactive
+1008,Emily,Wilson,emily.wilson@company.com,555-3456,HR,72000,2022-02-28,Active
+1009,David,Martinez,david@company.com,555-4567,Sales,80000,15/06/2021,Active
+1010,Lisa,Anderson,lisa.anderson@company.com,,Finance,91000,2019-12-01,Active
+1011,Chris,Taylor,chris.taylor@company.com,555-6789,IT,null,2020-08-17,Active
+1002,Jane,Smith,jane.smith@company.com,(555) 234-5678,Marketing,82000,2019-03-22,Active
+1012,Nancy,White,nancy.white@company.com,555-7890,Operations,77000,2021-01-25,active
+1013,Robert,Harris,robert.harris@company.com,555-8901,Sales,  79000  ,2018-11-30,Active
+1014,Maria,Garcia,,555-9012,HR,69000,2022-04-15,Active
+1015,Kevin,Clark,kevin.clark@company.com,555-0123,Finance,89000,2020-07-08,Terminated

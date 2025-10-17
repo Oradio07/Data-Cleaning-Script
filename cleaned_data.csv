@@ -1,0 +1,11 @@
+employee_id,first_name,last_name,email,phone,department,salary,hire_date,status
+1001.0,John,Doe,john.doe@company.com,555-1234,Sales,75000.0,2020-01-15,Active
+1002.0,Jane,Smith,jane.smith@company.com,(555) 234-5678,Marketing,82000.0,2019-03-22,Active
+1003.0,Bob,Johnson,bob.johnson@,5551234567,IT,95000.0,2018-07-10,active
+1005.0,Mike,Davis,MIKE.DAVIS@COMPANY.COM,555.789.0123,Sales,75000.0,2021-05-30,Active
+1007.0,Tom,Brown,tom.brown@company.com,555-2345,IT,98000.0,2017-09-05,Inactive
+1008.0,Emily,Wilson,emily.wilson@company.com,555-3456,HR,72000.0,2022-02-28,Active
+1009.0,David,Martinez,david@company.com,555-4567,Sales,80000.0,15/06/2021,Active
+1012.0,Nancy,White,nancy.white@company.com,555-7890,Operations,77000.0,2021-01-25,active
+1013.0,Robert,Harris,robert.harris@company.com,555-8901,Sales,79000.0,2018-11-30,Active
+1015.0,Kevin,Clark,kevin.clark@company.com,555-0123,Finance,89000.0,2020-07-08,Terminated
